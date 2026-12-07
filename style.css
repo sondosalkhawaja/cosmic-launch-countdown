@@ -1,0 +1,270 @@
+/* --- Global Styles & Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #ffffff;
+    background-color: #0f172a; /* bg-slate-900 */
+    overflow: hidden; /* To contain background elements */
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Main Layout & Background --- */
+#app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    position: relative;
+    background-image: linear-gradient(to bottom right, #0f172a, #3a0ca3, #0f172a); /* from-slate-900 via-purple-900 to-slate-900 */
+    text-align: center;
+}
+
+.background-overlay {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://picsum.photos/1920/1000?grayscale&blur=2');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.05;
+    z-index: 0;
+}
+
+.content-wrapper {
+    position: relative;
+    z-index: 1;
+    animation: fade-in-up 1s ease-out forwards;
+}
+
+/* --- Header --- */
+header {
+    margin-bottom: 2rem;
+}
+
+#brand-name {
+    font-size: clamp(2.5rem, 10vw, 4.5rem); /* Responsive font size */
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 15px rgba(192, 132, 252, 0.6);
+}
+
+#tagline {
+    font-size: clamp(1.125rem, 4vw, 1.5rem);
+    color: #e9d5ff; /* purple-200 */
+}
+
+/* --- Countdown Section --- */
+#countdown-section {
+    margin-bottom: 3rem;
+}
+
+#launching-in-text {
+    font-size: clamp(1.5rem, 6vw, 2.25rem);
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.1em;
+}
+
+#countdown-timer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.time-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-value-wrapper {
+    width: clamp(4.5rem, 18vw, 7rem);
+    height: clamp(4.5rem, 18vw, 7rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    position: relative;
+    overflow: hidden;
+}
+
+.time-value-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom right, rgba(255, 255, 255, 0.1), transparent);
+}
+
+.time-value {
+    font-family: monospace;
+    font-size: clamp(2.25rem, 10vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    position: relative;
+}
+
+.time-label {
+    margin-top: 0.75rem;
+    font-size: clamp(0.75rem, 3vw, 1rem);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #c4b5fd; /* purple-300 */
+}
+
+.separator {
+    font-size: clamp(2.5rem, 10vw, 4rem);
+    font-weight: 100;
+    padding-bottom: 2.5rem;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1;
+}
+
+#live-message {
+    font-size: clamp(3rem, 12vw, 4rem);
+    font-weight: 700;
+    color: #4ade80; /* green-400 */
+    text-shadow: 0 0 20px rgba(74, 222, 128, 0.8);
+    animation: pulse 2s infinite;
+}
+
+/* --- Footer & Form --- */
+#footer-section {
+    width: 100%;
+    max-width: 28rem;
+    margin: 0 auto;
+}
+
+.notify-text {
+    margin-bottom: 1rem;
+    font-size: 1.125rem;
+    color: #cbd5e1; /* slate-300 */
+}
+
+#email-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+#email-input {
+    flex-grow: 1;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.375rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 1rem;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    transition: all 0.3s ease;
+}
+
+#email-input::placeholder {
+    color: #94a3b8; /* slate-400 */
+}
+
+#email-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #a855f7; /* ring-purple-500 */
+}
+
+#submit-button {
+    padding: 0.75rem 1.5rem;
+    background-color: #9333ea; /* purple-600 */
+    border: none;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(147, 51, 234, 0.3), 0 2px 4px -2px rgba(147, 51, 234, 0.3);
+}
+
+#submit-button:hover {
+    background-color: #7e22ce; /* hover:bg-purple-700 */
+}
+
+#submit-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #0f172a, 0 0 0 4px #a855f7; /* focus ring */
+}
+
+#subscribe-message {
+    color: #4ade80; /* green-400 */
+    font-size: 1.125rem;
+    padding: 0.75rem 0;
+}
+
+.copyright-text {
+    margin-top: 2rem;
+    font-size: 0.875rem;
+    color: #94a3b8; /* slate-400 */
+}
+
+.copyright-text a {
+    color: inherit;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.copyright-text a:hover {
+    color: #c4b5fd; /* hover:text-purple-300 */
+}
+
+/* --- Utility & Animation Classes --- */
+.hidden {
+    display: none !important;
+}
+
+@keyframes fade-in-up {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+/* --- Responsive Styles --- */
+@media (min-width: 640px) {
+    #countdown-timer {
+        gap: 1.5rem;
+    }
+    
+    .separator {
+      padding-bottom: 2rem;
+    }
+
+    #email-form {
+        flex-direction: row;
+    }
+}

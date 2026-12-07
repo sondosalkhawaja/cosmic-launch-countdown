@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Launch Countdown</title>
+    <link rel="icon" href="favicon/telescope.png" type="image/png">
+    <meta author="Sondos Alkhawaja">
+    <meta name="description" content="Countdown to the launch of StellarScape, a revolutionary space exploration platform. Stay informed and be the first to know when we go live!">
+    <meta name="keywords" content="StellarScape, space exploration, launch countdown">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <main id="app-container">
+        <div class="background-overlay"></div>
+        <div class="content-wrapper">
+            <header>
+                <h1 id="brand-name">StellarScape</h1>
+                <p id="tagline">A New Universe Awaits</p>
+            </header>
+
+            <section id="countdown-section">
+                <div id="live-message" class="hidden">We're Live!</div>
+                <div id="timer-wrapper">
+                    <h2 id="launching-in-text">Launching In</h2>
+                    <div id="countdown-timer">
+                        <div class="time-card">
+                            <div class="time-value-wrapper">
+                                <span id="days" class="time-value">00</span>
+                            </div>
+                            <span class="time-label">Days</span>
+                        </div>
+                        <span class="separator">:</span>
+                        <div class="time-card">
+                            <div class="time-value-wrapper">
+                                <span id="hours" class="time-value">00</span>
+                            </div>
+                            <span class="time-label">Hours</span>
+                        </div>
+                        <span class="separator">:</span>
+                        <div class="time-card">
+                           <div class="time-value-wrapper">
+                                <span id="minutes" class="time-value">00</span>
+                            </div>
+                            <span class="time-label">Minutes</span>
+                        </div>
+                        <span class="separator">:</span>
+                        <div class="time-card">
+                            <div class="time-value-wrapper">
+                                <span id="seconds" class="time-value">00</span>
+                            </div>
+                            <span class="time-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer id="footer-section">
+                <p class="notify-text">Be the first to know when we launch.</p>
+                <div id="subscribe-message" class="hidden">Thank you for subscribing!</div>
+                <form id="email-form">
+                    <input type="email" id="email-input" placeholder="Enter your email address" required>
+                    <button type="submit" id="submit-button">Notify Me</button>
+                </form>
+                <p class="copyright-text">
+                    © <span id="year"></span> Created by 
+                    <a href="https://github.com/sondosalkhawaja" target="_blank" rel="noopener noreferrer">Sondos Alkhawaja</a>
+                </p>
+            </footer>
+        </div>
+    </main>
+    <script src="script.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
