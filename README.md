@@ -2,6 +2,10 @@
 
 A minimal, accessible launch landing page that displays a live countdown to a configured launch date and includes a simple client-side email capture. The project is optimized for fast local development with Vite and is easy to deploy as a static site.
 
+## Domain
+
+Click here <a href="https://sondosalkhawaja.github.io/cosmic-launch-countdown/">StellarScape</a> to see the full project.
+
 ## What this repo contains
 
 - A single-page static site (HTML/CSS/JS) that shows a countdown timer (days, hours, minutes, seconds).
