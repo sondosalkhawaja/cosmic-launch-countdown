@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // --- CONFIGURATION ---
-    const LAUNCH_DATE = new Date('2025-12-31T00:00:00Z');
+    const LAUNCH_DATE = new Date('2026-12-31T12:30:45Z');
 
     // --- DOM ELEMENTS ---
     const daysEl = document.getElementById('days');
